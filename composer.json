@@ -1,0 +1,17 @@
+{
+    "name": "horde/jmap",
+    "description": "PHP object model for the JMAP protocol family (RFC 8620, 8621, 8887, 9404, 9553, 9610, 9670).",
+    "type": "library",
+    "license": "LGPL-2.1-only",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Horde\\Jmap\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

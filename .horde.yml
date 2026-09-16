@@ -1,0 +1,47 @@
+---
+id: Jmap
+name: Jmap
+type: library
+full: Horde JMAP Library
+description: >-
+  A standalone, zero-framework-dependency PHP library for working with JMAP. Implements data types and request shapes defined in each of the main JMAP RFCs.
+  Intentionally keeps storage and infrastructure concerns out of the domain logic to be implemented by the application.
+list: horde
+homepage: http://www.horde.org/libraries/Horde_Jmap
+version:
+  release: 0.0.1
+  api: 0.0.1
+state:
+  release:
+  api: alpha
+license:
+  identifier: LGPL-2.1
+  uri: http://www.horde.org/licenses/lgpl21
+authors:
+  -
+    name: Ralf Lang
+    user: rlang
+    email: ralf.lang@ralf-lang.de
+    role: maintainer
+    active: true
+  -
+    name: Torben Dannhauer
+    user: tdannhauer
+    email: torben@dannhauer.de
+    role: maintainer
+    active: true
+dependencies:
+  required:
+    php: ^8.2
+    ext:
+      hash: '*'
+      openssl: '*'
+keywords:
+  - jmap
+  - mail
+  - contacts
+  - calendars
+vendor: horde
+quality:
+  phpstan:
+    level: 1

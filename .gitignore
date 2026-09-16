@@ -1,0 +1,58 @@
+.DS_Store
+.buildpath
+.cache
+.project
+.settings
+nbproject/
+*~
+.#*
+*.bak
+*.orig
+*.rej
+*.swp
+*.kdev4
+.kdev4/*
+
+# Ignore ALL config files
+conf.php
+
+# Ignore testing files
+run-tests.log
+/test/*/*/*.diff
+/test/*/*/*.exp
+/test/*/*/*.log
+/test/*/*/*.out
+/test/*/*/*/*.diff
+/test/*/*/*/*.exp
+/test/*/*/*/*.log
+/test/*/*/*/*.out
+## composer plugin's var/config tree shall not be committed.
+/var 
+/vendor
+/composer.lock
+/web
+/.phpunit.cache
+.phpunit.results.cache
+.php-cs-fixer.cache
+
+# Added by horde-components QC --fix-qc-issues
+# Build artifacts directory
+/build/
+# PHPStorm IDE settings
+/.idea/
+# VSCode IDE settings
+/.vscode/
+# Claude Code CLI cache and state
+/.claude/
+# Cline extension data
+/.cline/
+# PHPUnit result cache
+/.phpunit.result.cache
+# PHPStan local configuration (if not committed)
+/phpstan.neon
+# PHPStan cache directory
+/.phpstan.cache/
+
+# Added by horde-components QC --fix-qc-issues
+# Local PHP configuration files
+**/*.local.php
