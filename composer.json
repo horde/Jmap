@@ -1,17 +1,48 @@
 {
     "name": "horde/jmap",
-    "description": "PHP object model for the JMAP protocol family (RFC 8620, 8621, 8887, 9404, 9553, 9610, 9670).",
+    "description": "Horde JMAP Library",
     "type": "library",
-    "license": "LGPL-2.1-only",
+    "homepage": "http://www.horde.org/libraries/Horde_Jmap",
+    "license": "LGPL-2.1",
+    "authors": [
+        {
+            "name": "Ralf Lang",
+            "email": "ralf.lang@ralf-lang.de",
+            "role": "maintainer"
+        },
+        {
+            "name": "Torben Dannhauer",
+            "email": "torben@dannhauer.de",
+            "role": "maintainer"
+        }
+    ],
+    "keywords": [
+        "jmap",
+        "mail",
+        "contacts",
+        "calendars"
+    ],
+    "time": "2026-12-19",
+    "repositories": [],
     "require": {
-        "php": ">=8.2"
+        "php": "^8.2",
+        "ext-hash": "*",
+        "ext-openssl": "*"
     },
+    "require-dev": {},
+    "suggest": {},
     "autoload": {
         "psr-4": {
             "Horde\\Jmap\\": "src/"
         }
     },
+    "autoload-dev": {},
     "config": {
-        "sort-packages": true
+        "allow-plugins": {}
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-FRAMEWORK_6_1": "0.x-dev"
+        }
     }
 }
